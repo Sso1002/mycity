@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "name": "관악구",
+    "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/gwanak.jpeg",
+    "spots": [
+      {
+        "id": 1,
+        "name": "샤로수길",
+        "description": "서울대입구역 근처의 트렌디한 맛집과 카페가 모여있습니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_g1.jpg"
+      },
+      {
+        "id": 2,
+        "name": "낙성대공원",
+        "description": "강감찬 장군을 기리는 사당인 안국사가 있으며 산책하기 좋은 공원입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_g2.jpeg"
+      },
+      {
+        "id": 3,
+        "name": "관악산",
+        "description": "산책하기에도 좋고 등산하기에도 적당한 높이의 산입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_g3.jpeg"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "용산구",
+    "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/yongsan.jpeg",
+    "spots": [
+      {
+        "id": 4,
+        "name": "N서울타워",
+        "description": "남산 정상에 위치하여 서울의 야경을 한눈에 내려다볼 수 있는 랜드마크입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_y1.jpg"
+      },
+      {
+        "id": 5,
+        "name": "국립중앙박물관",
+        "description": "한국의 역사와 예술을 깊이 있게 이해할 수 있는 국내 최대 규모의 박물관입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_y2.jpeg"
+      },
+      {
+        "id": 6,
+        "name": "용산아이파크몰",
+        "description": "쇼핑몰과 식당가, 팝업스토어 등 다양한 놀거리가 가득합니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_y3.jpeg"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "동작구",
+    "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/dongjak.jpeg",
+    "spots": [
+      {
+        "id": 7,
+        "name": "보라매공원",
+        "description": "넓은 잔디밭과 호수, 산책로가 잘 조성된 대형 공원입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_d1.jpeg"
+      },
+      {
+        "id": 8,
+        "name": "노들섬",
+        "description": "한강 한가운데 위치한 복합 문화 공간으로 라이브 공연도 즐길 수 있습니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_d2.jpg"
+      },
+      {
+        "id": 9,
+        "name": "국립서울현충원",
+        "description": "국가와 민족을 위해 헌신한 분들을 모신 숭고하고 경건한 장소입니다.",
+        "img_src": "https://raw.githubusercontent.com/Sso1002/mycity/main/img_d3.jpg"
+      }
+    ]
+  }
+]
